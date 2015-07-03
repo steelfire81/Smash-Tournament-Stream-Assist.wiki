@@ -1,2 +1,7 @@
-* build icon files into the program itself
-* add Melee (and eventually Project M, 64) icon set
+**MAJOR**
+* redo the GUI to look cooler
+* make description file optional
+* allow changing between different icon sets
+
+**MINOR**
+* add PM and 64 icon sets
